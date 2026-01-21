@@ -4,3 +4,5 @@ def outer():
     inner()
 my_python = outer
 my_python()
+
+print("Hey beautiful!")
